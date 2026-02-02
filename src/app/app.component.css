@@ -1,0 +1,30 @@
+.drag-container {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    overflow: hidden;
+    width: 350px;
+}
+
+.drag-item {
+    padding: 15px;
+    background: white;
+    border-bottom: 1px solid #eee;
+    display: flex;
+    justify-content: space-between;
+    cursor: grab;
+}
+
+
+/* Style for the item currently being dragged */
+
+.cdk-drag-preview {
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.1);
+    background: #f9f9f9;
+}
+
+
+/* Animation for items sliding into place */
+
+.cdk-drop-list-dragging .cdk-drag {
+    transition: transform 250ms cubic-bezier(0, 0, 0.2, 1);
+}
